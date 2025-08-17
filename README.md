@@ -1,4 +1,4 @@
-# RelaxSpa - Production-Grade Flutter App
+# Flutter - Production-Grade Flutter App
 
 A production-ready Flutter application with comprehensive error handling, robust API management, and scalable architecture.
 
