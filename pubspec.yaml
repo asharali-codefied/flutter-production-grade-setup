@@ -1,0 +1,75 @@
+name: relaxspa
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  # Core dependencies
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_bloc: ^9.1.1
+  hydrated_bloc: ^10.1.1
+  
+  # API & Networking
+  dio: ^5.9.0
+  retrofit: ^4.7.1
+  connectivity_plus: ^6.0.0
+  
+  # Data & Serialization
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+  equatable: ^2.0.7
+  
+  # Local Storage & Caching
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  shared_preferences: ^2.5.3
+  path_provider: ^2.1.4
+  
+  # Navigation
+  go_router: ^16.1.0
+  
+  # Error Handling & Monitoring
+  sentry_flutter: ^9.6.0
+  
+  # Environment & Config
+  flutter_dotenv: ^5.1.0
+  
+  # Utilities
+  intl: ^0.20.2
+  lottie: ^3.3.1
+  flutter_svg: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  
+  # Code Generation
+  build_runner: ^2.7.0
+  freezed: ^3.2.0
+  json_serializable: ^6.10.0
+  retrofit_generator: ^10.0.2
+  
+  # Testing
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.3
+  network_image_mock: ^2.1.1
+  
+  # Linting
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - .env.dev
+    - .env.staging
+    - .env.prod
+    - assets/
